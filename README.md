@@ -142,10 +142,6 @@ npm run build
 git push origin main
 ```
 
-## Made By
-
-**MUSTAFA** — smashing burgers and code since 2024
-
 ---
 
 Feel free to open issues or submit PRs if you want to contribute.

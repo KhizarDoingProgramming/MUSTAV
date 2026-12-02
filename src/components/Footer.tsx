@@ -170,22 +170,6 @@ export default function Footer() {
               ))}
             </div>
           </ScrollReveal>
-
-          {/* Owner */}
-          <ScrollReveal delay={300}>
-            <p
-              className="text-mustard text-[1.1vw] max-md:text-[3.5vw] uppercase tracking-wider mb-[1.5vw]"
-              style={{ fontFamily: "var(--font-mouse)" }}
-            >
-              Owner
-            </p>
-            <p
-              className="text-body text-beige/50"
-              style={{ fontFamily: "var(--font-mouse)" }}
-            >
-              Mustafa
-            </p>
-          </ScrollReveal>
         </div>
 
         {/* Bottom bar */}
